@@ -94,9 +94,9 @@ void handleSerialCommand() {
     cmdPassword(value);
   } else if (command == "hostname") {
     cmdHostname(value);
-  } else if (command == "wifiEnable") {
+  } else if (command == "wifienable") {
     cmdWifiEnable(value);
-  } else if (command == "wifiCommand") {
+  } else if (command == "wificommand") {
     cmdWifiCommand(value);
     /*
     } else if (command == "ping") {
