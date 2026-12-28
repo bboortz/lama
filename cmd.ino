@@ -303,7 +303,7 @@ void cmdCrc(String value) {
   if (value == "0" || value == "1") {
     config.loraCrc = value.toInt();
   } else {
-    Serial.printf("Wrong parameter: %s. Try: 0 or 1\n", value);
+    Serial.printf("Wrong parameter: %s. Try: 0 or 1\n", value.c_str());
     return;
   }
   saveConfig();
@@ -314,7 +314,7 @@ void cmdAfc(String value) {
   if (value == "0" || value == "1") {
     config.loraAfc = value.toInt();
   } else {
-    Serial.printf("Wrong parameter: %s. Try: 0 or 1\n", value);
+    Serial.printf("Wrong parameter: %s. Try: 0 or 1\n", value.c_str());
     return;
   }
   saveConfig();
